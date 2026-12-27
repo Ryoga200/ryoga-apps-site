@@ -1,0 +1,65 @@
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #fff0ea;
+    color: #a63320;
+    font-size: 22px;
+}
+.catalog-main { padding-bottom: 80px; }
+.catalog-hero { padding: 64px 0 40px; }
+.catalog-intro { max-width: 650px; color: #58616a; }
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+.app-tile {
+    display: block;
+    min-width: 0;
+    padding: 26px;
+    border: 1px solid #e9dfda;
+    border-radius: 20px;
+    background: #fff;
+    color: #202b32;
+    text-decoration: none;
+    transition: border-color .15s, background-color .15s;
+}
+.app-tile:hover { border-color: #d98570; background: #fff8f5; color: #202b32; }
+.app-tile img { display: block; border-radius: 16px; }
+.app-tile h3 { margin: 18px 0 0; font-size: 24px; }
+.app-tile p { margin: 12px 0; overflow-wrap: anywhere; }
+.app-tile .app-local-name { margin-top: 2px; }
+.app-local-name, .tile-caption { color: #65717a; }
+.tile-caption { font-size: 14px; }
+.breadcrumb { margin: 28px 0 0; font-size: 14px; color: #65717a; }
+.app-main { padding-bottom: 70px; }
+.app-overview {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+    padding: 48px 0;
+}
+.overview-icon { width: 160px; height: 160px; border-radius: 38px; }
+.app-overview h1 { margin: 8px 0; }
+.resource-subtitle { display: block; font-size: 16px; font-weight: 400; color: #65717a; }
+.resource-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.resource-panel { border: 1px solid #e9dfda; border-radius: 20px; padding: 26px; }
+.resource-panel h3 { margin: 0 0 12px; }
+.resource-links { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 980px) and (min-width: 741px) {
+    .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 740px) {
+    .app-grid, .resource-grid { grid-template-columns: minmax(0, 1fr); }
+    .catalog-hero { padding: 40px 0 28px; }
+    .app-overview { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 30px 0; }
+    .overview-icon { width: 110px; height: 110px; border-radius: 28px; }
+    .resource-panel, .app-tile { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .app-tile { transition: none; }
+}
